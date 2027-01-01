@@ -84,7 +84,7 @@ if [ $? -eq 0 ]; then
     echo -e "Visit: ${YELLOW}https://chubbypenguin69.github.io/wifi-home-automation/${NC}"
     echo ""
     echo -e "${YELLOW}Remember:${NC} You still need to manually change the password"
-    echo -e "on your Nokia router at ${YELLOW}http://192.168.1.1${NC}"
+    echo -e "on your Nokia router!"
 else
     echo ""
     echo -e "${RED}✗ Push failed. Check your internet connection or SSH key.${NC}"
